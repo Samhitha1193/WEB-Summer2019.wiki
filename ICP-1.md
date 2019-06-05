@@ -1,4 +1,5 @@
 HTML Task
+
 1.Show that you have WebStorm installed on your machine
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/ICP-1/DOCUMENTATION/webstorm.png)
 2.Create GitHub Account. Create a repository in remote GitHub. Clone it to local machine. Create 2 (Source and Documentation) directories in local GitHub  
