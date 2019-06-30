@@ -1,13 +1,20 @@
 # LAB ASSIGNMENT - 1 
+## TEAM-2
  
 1. MOOC APPLICATION
-opening page of the application:
+
+Opening page of the application:
 We used nav bars and the nested lists for the display of sub menu.
 On the hover of the submenu, blocks are displayed.
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/1-1.png)
+Two types of user details are displayed:
+* Logged in user
+* Guest user
 
+For now, I put in the logged in user to be myself which is displayed in the form of contact card.
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/1-2.png)
 
+The guest user is shown as our team.
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/1-3.png)
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/1-4.png)
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/1-5.png)
