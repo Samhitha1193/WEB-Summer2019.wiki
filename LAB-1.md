@@ -91,7 +91,7 @@ The game gets over when the snake hits the maze.
 3. GOOGLE KNOWLEDGE GRAPH SEARCH API
 
 This is done using Angular Js by generating the API Key and adding it in the request URL
-The response is displayed for the search result in the form of Name, URL and details.
+The response is displayed for the search result in the form of Name, Description and details.
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/2-1.png)
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/2-2.png)
 
