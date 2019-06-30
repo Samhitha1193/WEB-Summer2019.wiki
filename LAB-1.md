@@ -19,10 +19,19 @@ The guest user is shown as our team.
 Two types of orders:
 Recent and old
 
-The details of the orders are displayed when you hover the card. The image is flipped to show the details
+
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/1-4.png)
+
+The details of the orders are displayed when you hover the card. The image is flipped to show the details
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/1-6.png)
+
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/1-7.png)
+
+Different types of Products like:
+* Development
+* IT & Software
+* Business
+* Design
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/1-8.png)
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/1-9.png)
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/1-10.png)
