@@ -1,7 +1,11 @@
-LAB ASSIGNMENT - 1 
-
+# LAB ASSIGNMENT - 1 
+ 
 1. MOOC APPLICATION
+opening page of the application:
+We used nav bars and the nested lists for the display of sub menu.
+On the hover of the submenu, blocks are displayed.
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/1-1.png)
+
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/1-2.png)
 
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/1-3.png)
