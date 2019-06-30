@@ -78,19 +78,19 @@ Contact page:
 
 2. SNAKE GAME
 The snake game app opening page:
-![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/2-1.png)
-![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/2-2.png)
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/3-1.png)
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/3-2.png)
 Score is displayed on the top.
-![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/2-3.png)
-![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/2-4.png)
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/3-3.png)
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/3-4.png)
 The game gets over when the snake hits the maze.
-![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/2-5.png)
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/3-5.png)
 
 3. GOOGLE KNOWLEDGE GRAPH SEARCH API
 
 This is done using Angular Js by generating the API Key and adding it in the request URL
 The response is displayed for the search result in the form of Name, URL and details.
-![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/3-1.jpeg)
-![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/3-2.jpeg)
-![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/3-3.jpeg)
-![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/3-4.jpeg)
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/2-1.jpeg)
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/2-2.jpeg)
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/2-3.jpeg)
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/2-4.jpeg)
