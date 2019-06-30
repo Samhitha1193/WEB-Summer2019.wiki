@@ -36,4 +36,15 @@ LAB ASSIGNMENT - 1
 
 
 2. SNAKE GAME
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/2-1.png)
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/2-2.png)
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/2-3.png)
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/2-4.png)
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/2-5.png)
+
 3. GOOGLE KNOWLEDGE GRAPH SEARCH API
+
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/3-1.jpeg)
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/3-2.jpeg)
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/3-3.jpeg)
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/3-4.jpeg)
