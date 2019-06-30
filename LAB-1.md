@@ -16,8 +16,11 @@ For now, I put in the logged in user to be myself which is displayed in the form
 
 The guest user is shown as our team.
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/1-3.png)
+Two types of orders:
+Recent and old
+
+The details of the orders are displayed when you hover the card. The image is flipped to show the details
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/1-4.png)
-![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/1-5.png)
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/1-6.png)
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/1-7.png)
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-1/DOCUMENTATION/1-8.png)
