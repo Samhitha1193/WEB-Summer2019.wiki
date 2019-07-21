@@ -1,0 +1,59 @@
+## Task1: 
+## Team-2
+### Create and manage user authentication in MEAN stack application by considering the following features: 
+### a.Let a user register
+### b.Save their data
+### c.Let the returning user log in
+### d.Keep a logged in user's session alive between page visits
+### e.Have some pages that can only be seen by logged in users
+### f.Change output to the screen depending on logged in status (e.g. a "login" button or a "my profile" button)
+
+Steps:
+1. Run the server.js file
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/1-1.png)
+
+2. Open the index.html file which is the first page of the application
+Registration page:
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/1-7.png)
+
+Successful registration:
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/1-8.png)
+
+Registration details added to mongodb:
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/1-9.png)
+
+User is redirected to login once he registers successfully
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/1-10.png)
+
+Once he logs in:
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/1-11.png)
+
+Updating user details once he logs in:
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/1-12.png)
+
+Same is reflected in the database:
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/1-13.png)
+
+Returning user log in:
+Details from mongodb:
+
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/1-2.png)
+
+Login page:
+
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/1-3.png)
+
+After logging in, user details are displayed. We can also update/delete user details.
+
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/1-4.png)
+
+Deleting user details:
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/1-5.png)
+
+Same is reflected in the mongo database
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/1-6.png)
+
+
+
+
+
