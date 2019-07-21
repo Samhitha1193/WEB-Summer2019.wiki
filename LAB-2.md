@@ -25,7 +25,7 @@ Registration details added to mongodb:
 User is redirected to login once he registers successfully
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/1-10.png)
 
-Once he logs in:
+Once he logs in, his details are displayed (similar to my profile button):
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/1-11.png)
 
 Updating user details once he logs in:
@@ -52,6 +52,9 @@ Deleting user details:
 
 Same is reflected in the mongo database
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/1-6.png)
+
+Page only visible to logged in users:
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/1-14.png)
 
 
 
