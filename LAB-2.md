@@ -58,6 +58,12 @@ Same is reflected in the mongo database
 Page only visible to logged in users:
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/1-14.png)
 
+## Task2:
+### Create a mobile application by considering the following features. The application should have good UI/UX.
+### a.Include features such as login, signup, and social login
+### b.After login, the application should display a welcome message with user details (e.g., username, gender, university, branch, profile image etc.). No limit on user details, you can use your creativity on this screen.
+### c.It should have a logout button
+
 
 
 
