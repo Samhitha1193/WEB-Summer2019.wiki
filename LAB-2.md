@@ -65,7 +65,7 @@ Page only visible to logged in users:
 ### c.It should have a logout button
 
 Opening page of the application
-![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/2-2.jpeg)
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/signup.jpeg)
 
 We enabled the facebook login for this app by creating API keys from facebook developers account and embedding them in the code
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/2-4.jpeg)
@@ -78,6 +78,7 @@ If the account is already logged in, the user is redirected directly to the face
 Once the user is logged in, the user details are displayed in the page. The logout button is also displayed
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/2-1.jpeg)
 
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/profile.jpeg)
 Once the user clicks on logout button, he's redirected to the first activity of the application.
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/2-2.jpeg)
 
