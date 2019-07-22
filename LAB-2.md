@@ -75,8 +75,11 @@ We enabled the facebook login for this app by creating API keys from facebook de
 If the account is already logged in, the user is redirected directly to the facebook profile.
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/2-5.jpeg)
 
-Once the user is logged in, the user details are displayed in the page.
+Once the user is logged in, the user details are displayed in the page. The logout button is also displayed
 ![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/2-1.jpeg)
+
+Once the user clicks on logout button, he's redirected to the first activity of the application.
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/2-2.jpeg)
 
 
 
