@@ -64,6 +64,22 @@ Page only visible to logged in users:
 ### b.After login, the application should display a welcome message with user details (e.g., username, gender, university, branch, profile image etc.). No limit on user details, you can use your creativity on this screen.
 ### c.It should have a logout button
 
+Opening page of the application
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/2-2.jpeg)
+
+We enabled the facebook login for this app by creating API keys from facebook developers account and embedding them in the code
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/2-4.jpeg)
+
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/2-3.jpeg)
+
+If the account is already logged in, the user is redirected directly to the facebook profile.
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/2-5.jpeg)
+
+Once the user is logged in, the user details are displayed in the page.
+![](https://github.com/Samhitha1193/WEB-Summer2019/blob/master/LAB-2/DOCUMENTATION/2-1.jpeg)
+
+
+
 
 
 
